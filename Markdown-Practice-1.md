@@ -1,6 +1,7 @@
 
 # Table of contents
 [Markdown Practice Session](##Markdown-Practice-Session)
+[table](##table)
 
 # Markdown Practice Session
 
