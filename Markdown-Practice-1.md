@@ -1,1 +1,12 @@
 # Markdown Practice Session
+we are learning the following
+* table
+* upload image
+
+## table
+|sl.no. |name | roll no. | attendance |grade |
+---|---|---|---|---|
+|1|absar|18|80\85| A|
+|2|anamika|24|73\85|B|
+
+## upload image
