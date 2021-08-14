@@ -1,8 +1,6 @@
 
 # Table of contents
 
-[Markdown Practice Session]{##Markdown-Practice-Session}
-
 
 # Markdown Practice Session
 
@@ -17,9 +15,9 @@ we are learning the following
 |2|anamika|24|73\85|B|
 
 ## upload image
+![Thankyou](https://github.com/tannisthasaha/Bangalore/blob/main/moving-thank-you-clipart.jpg)
 
+## creating a link
 
-creating a link
-
-for more information visit website
+for more information visit website[school reports](https://classroom.google.com/w/MzY4OTg2MzkyMDQz/tc/MzY4OTg2MzkyMDQ4)
 [my mail](mailto:tannistha2010@gmail.com)
